@@ -1,0 +1,252 @@
+(footprint "3.5mm Jack 1"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4f280b12-1870-4571-8ef7-94871165c63c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "3.5mm Jack 1"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "392797fe-9efc-427b-8f2d-73ed6220dc07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ff00fec-342c-4d6b-912f-51e8af577094")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5a08ad26-1ee3-41bb-8d8e-ad3a5d39a6c7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c68ff5d2-d2b2-4d53-a988-9474e262bd85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.4 9.1)
+		(end -4.4 23.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "80d43af2-e13e-4490-9c2c-c556000b6cc8")
+	)
+	(fp_line
+		(start -4.4 23.1)
+		(end 3.8 23.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1fe1a0e6-bb53-49b5-b512-5c7e59a8d0d5")
+	)
+	(fp_line
+		(start -2.2 5.1)
+		(end -2.2 9.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2d7c099a-985f-4dfe-b5c7-401454cbbc29")
+	)
+	(fp_line
+		(start -2.2 9.1)
+		(end -4.4 9.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2eb3f630-a094-438f-a372-cf25ecbc01cc")
+	)
+	(fp_line
+		(start 3.8 5.1)
+		(end -2.2 5.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "dfb86bd7-dba7-41e5-88a3-164374245026")
+	)
+	(fp_line
+		(start 3.8 9.1)
+		(end 3.8 5.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "78eb7259-f39a-43b1-bba2-1b0ee2e94362")
+	)
+	(fp_line
+		(start 3.8 23.1)
+		(end 3.8 9.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b6bf2465-f802-46ff-a8c0-4f12c5316bd2")
+	)
+	(fp_line
+		(start -4.4 9.1)
+		(end -2.2 9.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "188e294a-56f1-465f-893f-b7b40accad35")
+	)
+	(fp_line
+		(start -4.4 23.1)
+		(end -4.4 9.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "489c2fd7-6df9-46f8-800c-c326308208f6")
+	)
+	(fp_line
+		(start -2.2 5.1)
+		(end 3.8 5.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c102e9cd-8a09-4a6b-8214-8ba26e2c9363")
+	)
+	(fp_line
+		(start -2.2 9.1)
+		(end -2.2 5.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5c91d090-9a86-4753-bf38-9b553b02dd4d")
+	)
+	(fp_line
+		(start 3.8 5.1)
+		(end 3.8 23.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ef61474b-ff7c-44dc-bc41-fa5232d09866")
+	)
+	(fp_line
+		(start 3.8 23.1)
+		(end -4.4 23.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8c9c6be7-68f7-4449-850b-3231ea63d11d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "93929bd2-ebc6-4440-b1f1-cf94c5c3548e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 1.2 10.6)
+		(size 2.3 1.5)
+		(drill oval 1.5 0.762)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f4da5b0f-7720-448a-a9ae-821e443ce316")
+	)
+	(pad "2" thru_hole oval
+		(at -0.8 13.3)
+		(size 2.3 1.5)
+		(drill oval 1.5 0.762)
+		(layers "*.Cu" "*.Mask" "B.SilkS")
+		(remove_unused_layers no)
+		(uuid "de493871-ed90-4d6d-b6ee-9a5ac173cfbf")
+	)
+	(pad "3" thru_hole oval
+		(at 1.2 15.9)
+		(size 2.3 1.5)
+		(drill oval 1.5 0.762)
+		(layers "*.Cu" "*.Mask" "B.SilkS")
+		(remove_unused_layers no)
+		(uuid "604d83d0-9002-4731-8e59-76bed2991c9a")
+	)
+	(pad "4" thru_hole oval
+		(at -0.8 18.9)
+		(size 2.3 1.5)
+		(drill oval 1.5 0.762)
+		(layers "*.Cu" "*.Mask" "B.SilkS")
+		(remove_unused_layers no)
+		(uuid "466ecca7-365c-4ca3-b59b-4083efe9f3e0")
+	)
+	(pad "5" thru_hole oval
+		(at 1.2 21.7)
+		(size 2.3 1.5)
+		(drill oval 1.5 0.762)
+		(layers "*.Cu" "*.Mask" "B.SilkS")
+		(remove_unused_layers no)
+		(uuid "fa9e90e9-87c7-4872-a9c0-f31d1d752538")
+	)
+)
